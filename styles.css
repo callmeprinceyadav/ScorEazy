@@ -1,0 +1,383 @@
+/* Base Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #222;
+  background: #f9fafe;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: #4a32a8;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+p,
+ul li,
+dd {
+  color: #444;
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0.5rem auto 1.2rem;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #6350ff 0%, #a16eff 100%);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section h1 {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+}
+
+.hero-section p {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  font-weight: 500;
+}
+
+/* Floating Shapes */
+.floating-shapes::before,
+.floating-shapes::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  animation: floatShape 8s infinite ease-in-out;
+  z-index: 0;
+}
+
+.floating-shapes::before {
+  width: 200px;
+  height: 200px;
+  top: 10%;
+  left: 5%;
+}
+
+.floating-shapes::after {
+  width: 150px;
+  height: 150px;
+  bottom: 10%;
+  right: 10%;
+}
+
+@keyframes floatShape {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.05);
+  }
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: #ffd600;
+  color: #222;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 6px 12px rgba(255, 214, 0, 0.48);
+  transition: all 0.25s ease;
+  display: inline-block;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #ffca00;
+  box-shadow: 0 8px 20px rgba(255, 214, 0, 0.7);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+/* About Course */
+.about-course ul {
+  list-style: inside disc;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  padding-left: 1rem;
+}
+
+.about-course ul li {
+  padding: 0.3rem 0;
+  font-weight: 600;
+  color: #5b49b8;
+  transition: color 0.3s ease;
+}
+
+.about-course ul li:hover {
+  color: #a16eff;
+  cursor: default;
+}
+
+/* Benefits Grid */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.benefit-card {
+  background: white;
+  box-shadow: 0 10px 25px rgba(99, 80, 255, 0.15);
+  border-radius: 15px;
+  padding: 2rem 1.5rem 2.5rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover,
+.benefit-card:focus-within {
+  box-shadow: 0 20px 40px rgba(99, 80, 255, 0.3);
+  transform: translateY(-10px);
+  cursor: pointer;
+}
+
+.benefit-card img {
+  width: 80px;
+  margin-bottom: 1.25rem;
+}
+
+.benefit-card h3 {
+  color: #5030ff;
+  margin-bottom: 1rem;
+}
+
+.benefit-card p {
+  color: #666;
+  font-size: 1rem;
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+/* Enrollment Section */
+.enrollment {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 4rem 2rem;
+  margin: 4rem auto;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(99, 80, 255, 0.2);
+  max-width: 700px;
+  transition: box-shadow 0.3s ease;
+}
+
+.enrollment:hover,
+.enrollment:focus-within {
+  box-shadow: 0 18px 50px rgba(99, 80, 255, 0.3);
+}
+
+.enrollment p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+/* Testimonials */
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.testimonial-card {
+  background: #f9fafe;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 8px 8px 20px #d3d9e8, -8px -8px 20px #ffffff;
+  position: relative;
+  font-style: italic;
+  color: #4a4a4a;
+  line-height: 1.5;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card::before {
+  content: "“";
+  font-size: 5rem;
+  color: #6350ff;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  opacity: 0.15;
+  font-family: Georgia, serif;
+}
+
+.testimonial-card:hover,
+.testimonial-card:focus-within {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 60px rgb(99 80 255 / 0.4);
+  cursor: pointer;
+}
+
+.testimonial-card p {
+  margin-top: 1rem;
+  text-align: right;
+  font-weight: 700;
+  font-style: normal;
+  color: #5030ff;
+}
+
+/* FAQs */
+.faqs {
+  max-width: 800px;
+  margin: 0 auto 5rem;
+  padding: 0 1rem;
+}
+
+.faqs dl dt {
+  font-weight: 700;
+  padding: 1rem 0 0.5rem;
+  border-bottom: 2px solid #6350ff;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.faqs dl dt:hover,
+.faqs dl dt:focus {
+  color: #a16eff;
+  outline: none;
+}
+
+.faqs dl dd {
+  padding: 0.5rem 0 1.5rem 1.25rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid #ddd;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: #777;
+  text-align: center;
+}
+
+.footer nav {
+  margin-top: 0.5rem;
+}
+
+.footer nav a {
+  margin: 0 1rem;
+  color: #6350ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer nav a:hover,
+.footer nav a:focus {
+  color: #a16eff;
+  outline: none;
+  text-decoration: underline;
+}
+
+/* Responsive Typography & Layout */
+@media (max-width: 900px) {
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .btn-primary {
+    padding: 0.85rem 1.8rem;
+    font-size: 1rem;
+  }
+
+  .about-course ul li,
+  p,
+  dd {
+    font-size: 1rem;
+    max-width: 100%;
+  }
+
+  .benefit-card p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .btn-primary {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
+  }
+}
